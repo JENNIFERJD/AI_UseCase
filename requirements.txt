@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-groq # Keep Groq
+langchain-core
+langchain-community
+unstructured
+markdown # Still useful for text processing
+duckduckgo_search
+scikit-learn
+pypdf # For PDF document loading
+langchain-cohere
